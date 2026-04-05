@@ -2,7 +2,7 @@
 
 This project provides a compatible version of the [obra/superpowers](https://github.com/obra/superpowers) skills for use with **Amazon Q** (IDE extensions for IntelliJ IDEA, VS Code, etc.).
 
-It is specifically designed for **Corporate Environments** where the Amazon Q CLI and MCP (Model Context Protocol) functionalities may be disabled by administrators.
+It is specifically designed for **Managed Environments** where the Amazon Q CLI and MCP (Model Context Protocol) functionalities may be disabled by administrators.
 
 ## 🚀 The Goal
 
@@ -19,7 +19,7 @@ To comply with how Amazon Q loads custom prompts, this project uses a specific s
 
 ## 📥 Installation
 
-Since you are moving these from a personal device to a corporate device, follow these steps:
+Since you are moving these between devices, follow these steps:
 
 1.  **Prompts**: Copy all `.md` files from the root of this project to:
     `$HOME/.aws/.amazonq/prompts/`
